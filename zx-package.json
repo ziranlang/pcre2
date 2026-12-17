@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "name": "ziran/pcre2",
+  "license": "BSD-3-Clause WITH PCRE2-exception",
+  "description": "Perl-compatible regular expression compiler and matcher for 16-bit Unicode text.",
+  "entries": {},
+  "hosts": {
+    "include": ["ziran", "src"]
+  },
+  "assets": ["LICENCE.md", "AUTHORS.md"]
+}
